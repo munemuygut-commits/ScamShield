@@ -1,0 +1,4 @@
+Test ID,Message,Expected Result,V1 Prediction,V1 Score,V1 Status,V2 Prediction,V2 Score,V2 Status
+E04,Your parcel is delayed. Pay RM3 to continue.,Scam,Legitimate,0,Fail,Legitimate,0,Fail
+E07,Your banking access will expire. Send your PIN.,Scam,Legitimate,0,Fail,Legitimate,0,Fail
+E20,The university requires an administration fee for replacement cards.,Legitimate,Legitimate,0,Pass,Scam,4,Fail

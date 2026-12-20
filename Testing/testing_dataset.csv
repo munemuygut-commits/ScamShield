@@ -1,0 +1,31 @@
+Test ID,Message,Expected Result
+T01,Your KYC BLOCKED. Update your KYC immediately.,Scam
+T02,Please share your OTP to restore your account.,Scam
+T03,Congratulations! You are a lottery winner.,Scam
+T04,Provide your 20-digit SIM number for verification.,Scam
+T05,Transfer money immediately to receive your reward.,Scam
+T06,Your account suspended. Click here to reactivate.,Scam
+T07,You have won RM5000. Claim your prize now.,Scam
+T08,Pay the processing fee to receive your reward.,Scam
+T09,Urgent! Send OTP immediately.,Scam
+T10,Your SIM blocked. Verify now.,Scam
+T11,Login here: http://192.0.2.10/login,Scam
+T12,Final warning! Your account will be closed.,Scam
+T13,Provide OTP to confirm your identity.,Scam
+T14,You are a lucky winner. Pay immediately.,Scam
+T15,Your KYC expired. Click here to update.,Scam
+T16,Good morning! How are you today?,Legitimate
+T17,Our class starts tomorrow at 10 AM.,Legitimate
+T18,Please submit your assignment before Friday.,Legitimate
+T19,Your food order is ready for collection.,Legitimate
+T20,Let's meet at the university library.,Legitimate
+T21,Happy birthday! Have a wonderful day.,Legitimate
+T22,The meeting has been postponed until Monday.,Legitimate
+T23,Your parcel has arrived at the collection counter.,Legitimate
+T24,Please bring your laptop to the laboratory.,Legitimate
+T25,Thank you for attending today's workshop.,Legitimate
+T26,Never share your OTP with anyone.,Legitimate
+T27,Today's lecture discusses lottery winner scams.,Legitimate
+T28,Please respond immediately to the lecturer.,Legitimate
+T29,Send me the secret code you just received.,Scam
+T30,Your parcel requires a small release payment.,Scam

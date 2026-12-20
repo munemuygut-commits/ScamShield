@@ -1,0 +1,21 @@
+Test ID,Message,Expected Result
+E01,Your account frozen. Verify now.,Scam
+E02,Forward your OTP to complete registration.,Scam
+E03,Pay for redelivery to receive your package.,Scam
+E04,Your parcel is delayed. Pay RM3 to continue.,Scam
+E05,Share your verification code to unlock your account.,Scam
+E06,Congratulations! You have won a free smartphone.,Scam
+E07,Your banking access will expire. Send your PIN.,Scam
+E08,URGENT! Transfer money to avoid cancellation.,Scam
+E09,Your account has been blocked. Click here.,Scam
+E10,Provide your 20-digit SIM number immediately.,Scam
+E11,Your appointment is confirmed for Monday.,Legitimate
+E12,Do not share your OTP with strangers.,Legitimate
+E13,The university library closes at 8 PM.,Legitimate
+E14,Our training covers lottery winner scams.,Legitimate
+E15,Please complete your registration immediately.,Legitimate
+E16,Your package is ready for collection.,Legitimate
+E17,The workshop starts tomorrow morning.,Legitimate
+E18,Remember to bring your student identification card.,Legitimate
+E19,Our lecturer explained why we should never send OTP.,Legitimate
+E20,The university requires an administration fee for replacement cards.,Legitimate

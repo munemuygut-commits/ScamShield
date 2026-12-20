@@ -1,0 +1,5 @@
+Test ID,Message,Expected Result,Actual Result,Keywords Detected,URLs Detected,Risk Score,Risk Level,Status
+T26,Never share your OTP with anyone.,Legitimate,Scam,1,0,5,High Risk,Fail
+T27,Today's lecture discusses lottery winner scams.,Legitimate,Scam,1,0,3,Medium Risk,Fail
+T29,Send me the secret code you just received.,Scam,Legitimate,0,0,0,Low Risk,Fail
+T30,Your parcel requires a small release payment.,Scam,Legitimate,0,0,0,Low Risk,Fail

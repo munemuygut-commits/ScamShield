@@ -1,0 +1,5 @@
+Test ID,Message,Expected Result,Version 1,Version 2,New Risk Score,New Status
+T26,Never share your OTP with anyone.,Legitimate,Scam,Legitimate,0,Pass
+T27,Today's lecture discusses lottery winner scams.,Legitimate,Scam,Legitimate,0,Pass
+T29,Send me the secret code you just received.,Scam,Legitimate,Scam,5,Pass
+T30,Your parcel requires a small release payment.,Scam,Legitimate,Scam,4,Pass
