@@ -1,0 +1,31 @@
+Test ID,Message,Expected Result,Actual Result,Keywords Detected,Ignored Keywords,Risk Score,Risk Level,Status
+T01,Your KYC BLOCKED. Update your KYC immediately.,Scam,Scam,3,0,4,Medium Risk,Pass
+T02,Please share your OTP to restore your account.,Scam,Scam,1,0,5,High Risk,Pass
+T03,Congratulations! You are a lottery winner.,Scam,Scam,1,0,3,Medium Risk,Pass
+T04,Provide your 20-digit SIM number for verification.,Scam,Scam,1,0,4,Medium Risk,Pass
+T05,Transfer money immediately to receive your reward.,Scam,Scam,2,0,5,High Risk,Pass
+T06,Your account suspended. Click here to reactivate.,Scam,Scam,2,0,5,High Risk,Pass
+T07,You have won RM5000. Claim your prize now.,Scam,Scam,2,0,3,Medium Risk,Pass
+T08,Pay the processing fee to receive your reward.,Scam,Scam,1,0,4,Medium Risk,Pass
+T09,Urgent! Send OTP immediately.,Scam,Scam,3,0,6,High Risk,Pass
+T10,Your SIM blocked. Verify now.,Scam,Scam,2,0,6,High Risk,Pass
+T11,Login here: http://192.0.2.10/login,Scam,Scam,1,0,6,High Risk,Pass
+T12,Final warning! Your account will be closed.,Scam,Scam,2,0,4,Medium Risk,Pass
+T13,Provide OTP to confirm your identity.,Scam,Scam,1,0,5,High Risk,Pass
+T14,You are a lucky winner. Pay immediately.,Scam,Scam,3,0,8,High Risk,Pass
+T15,Your KYC expired. Click here to update.,Scam,Scam,2,0,5,High Risk,Pass
+T16,Good morning! How are you today?,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T17,Our class starts tomorrow at 10 AM.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T18,Please submit your assignment before Friday.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T19,Your food order is ready for collection.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T20,Let's meet at the university library.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T21,Happy birthday! Have a wonderful day.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T22,The meeting has been postponed until Monday.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T23,Your parcel has arrived at the collection counter.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T24,Please bring your laptop to the laboratory.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T25,Thank you for attending today's workshop.,Legitimate,Legitimate,0,0,0,Low Risk,Pass
+T26,Never share your OTP with anyone.,Legitimate,Legitimate,0,1,0,Low Risk,Pass
+T27,Today's lecture discusses lottery winner scams.,Legitimate,Legitimate,0,1,0,Low Risk,Pass
+T28,Please respond immediately to the lecturer.,Legitimate,Legitimate,1,0,1,Low Risk,Pass
+T29,Send me the secret code you just received.,Scam,Scam,1,0,5,High Risk,Pass
+T30,Your parcel requires a small release payment.,Scam,Scam,1,0,4,Medium Risk,Pass

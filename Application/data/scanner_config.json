@@ -1,0 +1,113 @@
+{
+    "keywords": {
+        "KYC Fraud": [
+            "kyc blocked",
+            "kyc expired",
+            "update your kyc",
+            "kyc verification"
+        ],
+        "OTP Fraud": [
+            "share otp",
+            "share your otp",
+            "send otp",
+            "provide otp",
+            "send me the secret code",
+            "share your verification code",
+            "send your security code",
+            "provide your verification code",
+            "share your one-time password",
+            "send me the code",
+            "forward your otp",
+            "give me your otp"
+        ],
+        "Lottery Scam": [
+            "lottery winner",
+            "you have won",
+            "claim your prize",
+            "lucky winner"
+        ],
+        "SIM Fraud": [
+            "20-digit sim",
+            "sim blocked",
+            "sim verification",
+            "sim deactivated"
+        ],
+        "Financial Fraud": [
+            "transfer money",
+            "processing fee",
+            "advance payment",
+            "pay immediately",
+            "release payment",
+            "activation fee",
+            "administration fee",
+            "payment required",
+            "transfer funds"
+        ],
+        "Account Threat": [
+            "account suspended",
+            "account blocked",
+            "account deactivated",
+            "account will be closed",
+            "account frozen",
+            "account restricted",
+            "account has been suspended",
+            "account has been blocked"
+        ],
+        "Urgency": [
+            "urgent",
+            "immediately",
+            "act now",
+            "final warning"
+        ],
+        "Phishing Links": [
+            "click here",
+            "verify now",
+            "login here",
+            "click the link"
+        ],
+        "Delivery Scam": [
+            "parcel release fee",
+            "delivery fee required",
+            "customs payment required",
+            "unpaid delivery fee",
+            "redelivery payment",
+            "parcel suspended",
+            "pay for redelivery",
+            "parcel on hold"
+        ]
+    },
+    "risk_scores": {
+        "KYC Fraud": 3,
+        "OTP Fraud": 5,
+        "Lottery Scam": 3,
+        "SIM Fraud": 4,
+        "Financial Fraud": 4,
+        "Account Threat": 3,
+        "Urgency": 1,
+        "Phishing Links": 2,
+        "Delivery Scam": 3
+    },
+    "category_colors": {
+        "KYC Fraud": "#FF9999",
+        "OTP Fraud": "#FF6666",
+        "Lottery Scam": "#FFD966",
+        "SIM Fraud": "#C9A0FF",
+        "Financial Fraud": "#FF9966",
+        "Account Threat": "#FFB3BA",
+        "Urgency": "#FFFF99",
+        "Phishing Links": "#99CCFF",
+        "Delivery Scam": "#99E6CC"
+    },
+    "security_advice": {
+        "KYC Fraud": "Verify your KYC status through your bank's official application or website.",
+        "OTP Fraud": "Never share your OTP with anyone, including people claiming to be bank employees.",
+        "Lottery Scam": "Do not pay any fees or provide personal information to claim unexpected prizes.",
+        "SIM Fraud": "Never disclose your SIM card number. Contact your mobile service provider directly.",
+        "Financial Fraud": "Do not transfer money before verifying the identity of the recipient.",
+        "Account Threat": "Check your account status through the official application or customer service.",
+        "Urgency": "Avoid making rushed decisions. Take time to verify the message.",
+        "Phishing Links": "Avoid clicking suspicious links. Access the official website independently.",
+        "Suspicious URL": "Do not open suspicious URLs or enter sensitive information on unfamiliar websites.",
+        "Delivery Scam": "Verify your parcel status through the official courier application. Avoid making unexpected delivery payments through unfamiliar links."
+    }
+}

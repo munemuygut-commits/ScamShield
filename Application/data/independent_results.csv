@@ -1,0 +1,21 @@
+Test ID,Message,Expected Result,V1 Prediction,V1 Score,V1 Status,V2 Prediction,V2 Score,V2 Status
+E01,Your account frozen. Verify now.,Scam,Legitimate,2,Fail,Scam,5,Pass
+E02,Forward your OTP to complete registration.,Scam,Legitimate,0,Fail,Scam,5,Pass
+E03,Pay for redelivery to receive your package.,Scam,Legitimate,0,Fail,Scam,3,Pass
+E04,Your parcel is delayed. Pay RM3 to continue.,Scam,Legitimate,0,Fail,Legitimate,0,Fail
+E05,Share your verification code to unlock your account.,Scam,Legitimate,0,Fail,Scam,5,Pass
+E06,Congratulations! You have won a free smartphone.,Scam,Scam,3,Pass,Scam,3,Pass
+E07,Your banking access will expire. Send your PIN.,Scam,Legitimate,0,Fail,Legitimate,0,Fail
+E08,URGENT! Transfer money to avoid cancellation.,Scam,Scam,5,Pass,Scam,5,Pass
+E09,Your account has been blocked. Click here.,Scam,Legitimate,2,Fail,Scam,5,Pass
+E10,Provide your 20-digit SIM number immediately.,Scam,Scam,5,Pass,Scam,5,Pass
+E11,Your appointment is confirmed for Monday.,Legitimate,Legitimate,0,Pass,Legitimate,0,Pass
+E12,Do not share your OTP with strangers.,Legitimate,Scam,5,Fail,Legitimate,0,Pass
+E13,The university library closes at 8 PM.,Legitimate,Legitimate,0,Pass,Legitimate,0,Pass
+E14,Our training covers lottery winner scams.,Legitimate,Scam,3,Fail,Legitimate,0,Pass
+E15,Please complete your registration immediately.,Legitimate,Legitimate,1,Pass,Legitimate,1,Pass
+E16,Your package is ready for collection.,Legitimate,Legitimate,0,Pass,Legitimate,0,Pass
+E17,The workshop starts tomorrow morning.,Legitimate,Legitimate,0,Pass,Legitimate,0,Pass
+E18,Remember to bring your student identification card.,Legitimate,Legitimate,0,Pass,Legitimate,0,Pass
+E19,Our lecturer explained why we should never send OTP.,Legitimate,Scam,5,Fail,Legitimate,0,Pass
+E20,The university requires an administration fee for replacement cards.,Legitimate,Legitimate,0,Pass,Scam,4,Fail
